@@ -120,7 +120,7 @@ const handlesubmit = (e) =>{
     </form>
 
     
-      <table>
+      <table className='md:w-180'>
         <thead>
           <tr>
             <td>Description</td>
@@ -144,7 +144,7 @@ const handlesubmit = (e) =>{
           <td>{quantity * tax}</td>
           <td className='amount'>{amount + (quantity * tax * amount)/100}</td>
 
-          <div className='flex flex-col gap-2 md:pl-20'> 
+          <div className='md:flex md:flex-row gap-1'> 
              <td><button onClick={() => deleterow(id)}><MdDelete /></button></td>
           <td><button onClick={() => editrow(id)}><MdModeEdit edit={edit}/></button></td>
         

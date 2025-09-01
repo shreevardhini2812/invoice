@@ -3,11 +3,12 @@ import Tableform from './Tableform'
 
 const tablecomp = ({list, total}) => {
   return (
-    <div>
+    <>
+    <div className='flex flex-row justify-between items-center p-3 md:pl-30'>
       
-      <table className='w-180 p-5'>
+      <table>
               <thead>
-                <tr className='flex flex-row gap-2 md:justify-between md:p-2'>
+                <tr>
                   <td className='font-bold md:text-xl'>Description</td>
                   <td className='font-bold md:text-xl'>Quantity</td>
                   <td className='font-bold md:text-xl'>Price</td>
@@ -22,14 +23,14 @@ const tablecomp = ({list, total}) => {
             {list.map(({id, description, price, quantity, tax, amount}) => (
               <React.Fragment key={id}>
               <tbody>
-                <tr className='flex flex-row gap-2 md:justify-between md:p-2'> 
+                <tr> 
               
                 
-                <td className='text-xl text-black'>{description}</td>
-                <td className='text-xl text-black'>{quantity}</td>
-                <td className='text-xl text-black'>{price}</td>
-                <td className='text-xl text-black'>{tax*quantity}</td>
-                <td className='text-xl text-black'>{amount + (quantity * tax * amount)/100}</td>
+                <td className='text-l text-black '>{description}</td>
+                <td className='text-l text-black'>{quantity}</td>
+                <td className='text-l text-black'>{price}</td>
+                <td className='text-l text-black'>{tax*quantity}</td>
+                <td className='text-l text-black'>{amount + (quantity * tax * amount)/100}</td>
               
               </tr>
               </tbody>
@@ -38,9 +39,11 @@ const tablecomp = ({list, total}) => {
       
             ))}
             </table>
-            <h2 className='text-xl font-bold md:justify-end md:items-end md:text-end pr-20 pt-10 pb-10'>Total : {total}</h2>
+            {/* <h3 className='text-xl font-bold md:justify-end md:items-end md:text-end pr-40 pt-20 '>Total : {total}</h3> */}
         
     </div>
+    <h3 className='text-xl font-bold md:justify-end md:items-end md:text-end pr-75 pb-5 '>Total : {total}</h3>
+    </>
   )
 }
 

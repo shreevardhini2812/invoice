@@ -11,8 +11,8 @@ const Header = ({handleprint , handledownload}) => {
       </div>
 
       <div className='flex flex-row gap-2 md:justify-end md:items-end md:relative md:bottom-10 md:right-10'>
-            <button className="btn-des" onClick={handleprint}>Print</button>
-            <button className="btn-des" onClick={handledownload}>Download</button>
+            <button onClick={handleprint}>Print</button>
+            <button onClick={handledownload}>Export</button>
       </div>
     </div>
   )

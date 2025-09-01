@@ -67,7 +67,7 @@ function App() {
   return (
     <div id='all'>
     {showinvoice ? 
-    <div className='bg-white-300 w-200 h-260'>
+    <div className='bg-white-300 w-200 h-260 sm:w-150'>
       <Header handleprint={handleprint} handledownload={handledownload}/>
       <Maindetails name={name} address={address} company={company} setcompany={setcompany}/>
       <Clientdetails clientname={clientname} clientaddress={clientaddress} />
@@ -148,7 +148,7 @@ function App() {
     <input className='w-50 bg-white' type="text" name='companyname' id='companyname' placeholder='Enter Company Name' value={company} onChange={(e)=>setcompany(e.target.value)}/>
       </div>
 
-    <div className='md:font-bold md:text-xl flex flex-row gap-3 text-black justify-between items-center pt-10 md:pl-5'>
+    <div className='md:font-bold md:text-xl md:flex md:flex-row md:gap-3 text-black md:justify-between md:items-center pt-10 md:w-160'>
     <div>
       <Tableform 
       tax={tax} settax={settax} 
